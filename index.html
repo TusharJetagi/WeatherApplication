@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather API</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&family=Roboto&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="container">
+      <h1>Weather App</h1>
+      <div class="project-container">
+        <!-- city input -->
+        <div class="input-button-grp">
+          <input type="text" placeholder="Enter city name" id="city-input" />
+          <button id="get-weather-btn">Get Weather</button>
+        </div>
+        <p class="city-name-error"></p>
+
+        <!-- Weather info will be shown here -->
+        <div id="weather-result"></div>
+      </div>
+    </div>
+  </body>
+  <script src="app.js"></script>
+</html>
